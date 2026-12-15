@@ -1,0 +1,4 @@
+module libaom {
+  header "aom/aomcx.h"
+  export *
+}

@@ -1,0 +1,5 @@
+module libyuv {
+  header "libyuv.h"
+  link "c++"
+  export *
+}

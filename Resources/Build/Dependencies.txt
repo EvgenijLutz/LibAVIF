@@ -1,0 +1,6 @@
+Static XCFrameworks to link together
+  libavif.xcframework
+  libdav1d.xcframework
+  libaom.xcframework
+  libyuv.xcframework
+System library: libc++ (.linkedLibrary("c++"))
